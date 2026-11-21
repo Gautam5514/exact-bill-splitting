@@ -1,0 +1,39 @@
+trained in 3.6s | test ROC-AUC=0.9290  PR-AUC=0.9631
+MLP on cpu: ROC-AUC=0.9293  PR-AUC=0.9634
+LGD transfers: 49
+{'n': 30, 'cross': 0.0, 'greedy': 28.85, 'greedy_ms': 0, 'pack': 25.0, 'pack_ms': 1, 'louvain': 22.1, 'louvain_ms': 1, 'lgd': 22.1, 'lgd_ms': 15, 'lgd_vs_greedy_%': 23.4, 'lgd_gap_to_best_%': 0.0, 'planted_bound': 22.15}
+{'n': 30, 'cross': 0.1, 'greedy': 28.95, 'greedy_ms': 0, 'pack': 27.5, 'pack_ms': 0, 'louvain': 24.95, 'louvain_ms': 3, 'lgd': 24.8, 'lgd_ms': 18, 'lgd_vs_greedy_%': 14.3, 'lgd_gap_to_best_%': 0.0}
+{'n': 30, 'cross': 0.3, 'greedy': 29.0, 'greedy_ms': 0, 'pack': 28.55, 'pack_ms': 0, 'louvain': 27.95, 'louvain_ms': 4, 'lgd': 27.8, 'lgd_ms': 20, 'lgd_vs_greedy_%': 4.1, 'lgd_gap_to_best_%': 0.0}
+{'n': 60, 'cross': 0.0, 'greedy': 58.85, 'greedy_ms': 0, 'pack': 52.45, 'pack_ms': 0, 'louvain': 44.8, 'louvain_ms': 3, 'lgd': 44.8, 'lgd_ms': 28, 'lgd_vs_greedy_%': 23.9, 'lgd_gap_to_best_%': 0.0, 'planted_bound': 44.8}
+{'n': 60, 'cross': 0.1, 'greedy': 58.7, 'greedy_ms': 0, 'pack': 55.35, 'pack_ms': 0, 'louvain': 49.95, 'louvain_ms': 5, 'lgd': 48.95, 'lgd_ms': 28, 'lgd_vs_greedy_%': 16.6, 'lgd_gap_to_best_%': 0.0}
+{'n': 60, 'cross': 0.3, 'greedy': 58.85, 'greedy_ms': 0, 'pack': 58.2, 'pack_ms': 0, 'louvain': 57.2, 'louvain_ms': 11, 'lgd': 57.1, 'lgd_ms': 49, 'lgd_vs_greedy_%': 3.0, 'lgd_gap_to_best_%': 0.0}
+{'n': 100, 'cross': 0.0, 'greedy': 98.45, 'greedy_ms': 0, 'pack': 87.4, 'pack_ms': 1, 'louvain': 74.35, 'louvain_ms': 6, 'lgd': 74.35, 'lgd_ms': 60, 'lgd_vs_greedy_%': 24.5, 'lgd_gap_to_best_%': 0.0, 'planted_bound': 74.35}
+{'n': 100, 'cross': 0.1, 'greedy': 98.85, 'greedy_ms': 0, 'pack': 93.4, 'pack_ms': 1, 'louvain': 84.2, 'louvain_ms': 8, 'lgd': 83.0, 'lgd_ms': 47, 'lgd_vs_greedy_%': 16.0, 'lgd_gap_to_best_%': 0.0}
+{'n': 100, 'cross': 0.3, 'greedy': 98.8, 'greedy_ms': 0, 'pack': 97.4, 'pack_ms': 1, 'louvain': 95.85, 'louvain_ms': 15, 'lgd': 95.45, 'lgd_ms': 66, 'lgd_vs_greedy_%': 3.4, 'lgd_gap_to_best_%': 0.0}
+{'n': 200, 'cross': 0.0, 'greedy': 198.55, 'greedy_ms': 0, 'pack': 176.7, 'pack_ms': 11, 'louvain': 148.85, 'louvain_ms': 11, 'lgd': 148.85, 'lgd_ms': 169, 'lgd_vs_greedy_%': 25.0, 'lgd_gap_to_best_%': 0.0, 'planted_bound': 148.85}
+{'n': 200, 'cross': 0.1, 'greedy': 198.65, 'greedy_ms': 0, 'pack': 187.95, 'pack_ms': 7, 'louvain': 168.85, 'louvain_ms': 22, 'lgd': 166.95, 'lgd_ms': 169, 'lgd_vs_greedy_%': 16.0, 'lgd_gap_to_best_%': 0.0}
+{'n': 200, 'cross': 0.3, 'greedy': 198.3, 'greedy_ms': 0, 'pack': 193.25, 'pack_ms': 5, 'louvain': 188.85, 'louvain_ms': 35, 'lgd': 188.55, 'lgd_ms': 219, 'lgd_vs_greedy_%': 4.9, 'lgd_gap_to_best_%': 0.0}
+evaluation took 21s
+      n  cross  greedy  greedy_ms    pack  pack_ms  louvain  louvain_ms     lgd  lgd_ms  lgd_vs_greedy_%  lgd_gap_to_best_%  planted_bound
+0    30    0.0   28.85          0   25.00        1    22.10           1   22.10      15             23.4                0.0          22.15
+1    30    0.1   28.95          0   27.50        0    24.95           3   24.80      18             14.3                0.0            NaN
+2    30    0.3   29.00          0   28.55        0    27.95           4   27.80      20              4.1                0.0            NaN
+3    60    0.0   58.85          0   52.45        0    44.80           3   44.80      28             23.9                0.0          44.80
+4    60    0.1   58.70          0   55.35        0    49.95           5   48.95      28             16.6                0.0            NaN
+5    60    0.3   58.85          0   58.20        0    57.20          11   57.10      49              3.0                0.0            NaN
+6   100    0.0   98.45          0   87.40        1    74.35           6   74.35      60             24.5                0.0          74.35
+7   100    0.1   98.85          0   93.40        1    84.20           8   83.00      47             16.0                0.0            NaN
+8   100    0.3   98.80          0   97.40        1    95.85          15   95.45      66              3.4                0.0            NaN
+9   200    0.0  198.55          0  176.70       11   148.85          11  148.85     169             25.0                0.0         148.85
+10  200    0.1  198.65          0  187.95        7   168.85          22  166.95     169             16.0                0.0            NaN
+11  200    0.3  198.30          0  193.25        5   188.85          35  188.55     219              4.9                0.0            NaN
+saved lgd_results.json
+
+[exited with code 0]
+
+=== Google Colab run (T4 GPU runtime, 2026-11-21) ===
+numpy 2.4.6 | networkx 3.7 ; DP at B=16: 0.03s
+train pairs=152,297 test pairs=29,930 positive rate=0.579
+HistGradientBoosting: trained in 4.8s | test ROC-AUC=0.9290 PR-AUC=0.9631
+MLP on cuda: ROC-AUC=0.9298 PR-AUC=0.9636
+Evaluation table identical to the local run above (same seed).

@@ -1,0 +1,107 @@
+{
+  "meta": {
+    "machine": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.13.5",
+    "B": 16
+  },
+  "rows": [
+    {
+      "method": "monolithic exact DP",
+      "n_active": 12,
+      "ms": 3.1,
+      "peak_MB": 0.1,
+      "measured": true
+    },
+    {
+      "method": "monolithic exact DP",
+      "n_active": 14,
+      "ms": 4.5,
+      "peak_MB": 0.3,
+      "measured": true
+    },
+    {
+      "method": "monolithic exact DP",
+      "n_active": 16,
+      "ms": 7.8,
+      "peak_MB": 1.0,
+      "measured": true
+    },
+    {
+      "method": "monolithic exact DP",
+      "n_active": 18,
+      "ms": 25.5,
+      "peak_MB": 7.5,
+      "measured": true
+    },
+    {
+      "method": "monolithic exact DP",
+      "n_active": 20,
+      "ms": 97.5,
+      "peak_MB": 30.0,
+      "measured": true
+    },
+    {
+      "method": "monolithic exact DP",
+      "n_active": 22,
+      "ms": 441.5,
+      "peak_MB": 120.0,
+      "measured": true
+    },
+    {
+      "method": "monolithic exact DP",
+      "n_active": 30,
+      "ms": null,
+      "peak_MB": 30720.0,
+      "measured": false
+    },
+    {
+      "method": "monolithic exact DP",
+      "n_active": 60,
+      "ms": null,
+      "peak_MB": 32985348833280.0,
+      "measured": false
+    },
+    {
+      "method": "monolithic exact DP",
+      "n_active": 100,
+      "ms": null,
+      "peak_MB": 3.6267774588438875e+25,
+      "measured": false
+    },
+    {
+      "method": "monolithic exact DP",
+      "n_active": 200,
+      "ms": null,
+      "peak_MB": 4.5974866225976666e+55,
+      "measured": false
+    },
+    {
+      "method": "LGD (blocks <= 16)",
+      "n_active": 30,
+      "ms": 50.9,
+      "peak_MB": 0.6,
+      "measured": true
+    },
+    {
+      "method": "LGD (blocks <= 16)",
+      "n_active": 60,
+      "ms": 148.8,
+      "peak_MB": 0.8,
+      "measured": true
+    },
+    {
+      "method": "LGD (blocks <= 16)",
+      "n_active": 100,
+      "ms": 354.7,
+      "peak_MB": 2.5,
+      "measured": true
+    },
+    {
+      "method": "LGD (blocks <= 16)",
+      "n_active": 200,
+      "ms": 1334.7,
+      "peak_MB": 10.3,
+      "measured": true
+    }
+  ]
+}

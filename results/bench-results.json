@@ -1,0 +1,182 @@
+{
+  "dp": [
+    {
+      "n": 12,
+      "medianMs": 0.2,
+      "maxMs": 1.6
+    },
+    {
+      "n": 14,
+      "medianMs": 0.8,
+      "maxMs": 0.9
+    },
+    {
+      "n": 16,
+      "medianMs": 3.2,
+      "maxMs": 3.4
+    },
+    {
+      "n": 18,
+      "medianMs": 13.2,
+      "maxMs": 13.5
+    },
+    {
+      "n": 20,
+      "medianMs": 56,
+      "maxMs": 69.8
+    },
+    {
+      "n": 22,
+      "medianMs": 0.2,
+      "maxMs": 1.4
+    }
+  ],
+  "settlement": [
+    {
+      "scenario": "unstructured",
+      "n": 6,
+      "greedy": 5,
+      "sem": 5,
+      "fewerPct": 0,
+      "certifiedOptimalPct": 100,
+      "meanMs": 0.1
+    },
+    {
+      "scenario": "unstructured",
+      "n": 10,
+      "greedy": 9,
+      "sem": 9,
+      "fewerPct": 0,
+      "certifiedOptimalPct": 100,
+      "meanMs": 0
+    },
+    {
+      "scenario": "unstructured",
+      "n": 14,
+      "greedy": 13,
+      "sem": 12.98,
+      "fewerPct": 0.2,
+      "certifiedOptimalPct": 100,
+      "meanMs": 0.7
+    },
+    {
+      "scenario": "unstructured",
+      "n": 18,
+      "greedy": 17,
+      "sem": 16.77,
+      "fewerPct": 1.4,
+      "certifiedOptimalPct": 100,
+      "meanMs": 12
+    },
+    {
+      "scenario": "unstructured",
+      "n": 24,
+      "greedy": 23,
+      "sem": 22.96,
+      "fewerPct": 0.2,
+      "certifiedOptimalPct": 0,
+      "meanMs": 1.1
+    },
+    {
+      "scenario": "unstructured",
+      "n": 40,
+      "greedy": 39,
+      "sem": 38.9,
+      "fewerPct": 0.3,
+      "certifiedOptimalPct": 0,
+      "meanMs": 0.3
+    },
+    {
+      "scenario": "unstructured",
+      "n": 100,
+      "greedy": 99,
+      "sem": 94.33,
+      "fewerPct": 4.7,
+      "certifiedOptimalPct": 0,
+      "meanMs": 4.5
+    },
+    {
+      "scenario": "clustered",
+      "n": 6,
+      "greedy": 4.16,
+      "sem": 3.68,
+      "fewerPct": 11.5,
+      "certifiedOptimalPct": 100,
+      "meanMs": 0
+    },
+    {
+      "scenario": "clustered",
+      "n": 10,
+      "greedy": 7.96,
+      "sem": 6.34,
+      "fewerPct": 20.4,
+      "certifiedOptimalPct": 100,
+      "meanMs": 0
+    },
+    {
+      "scenario": "clustered",
+      "n": 14,
+      "greedy": 11.94,
+      "sem": 8.96,
+      "fewerPct": 25,
+      "certifiedOptimalPct": 100,
+      "meanMs": 0.1
+    },
+    {
+      "scenario": "clustered",
+      "n": 18,
+      "greedy": 15.86,
+      "sem": 11.57,
+      "fewerPct": 27,
+      "certifiedOptimalPct": 100,
+      "meanMs": 1.5
+    },
+    {
+      "scenario": "clustered",
+      "n": 24,
+      "greedy": 22.06,
+      "sem": 15.63,
+      "fewerPct": 29.1,
+      "certifiedOptimalPct": 79,
+      "meanMs": 11.7
+    },
+    {
+      "scenario": "clustered",
+      "n": 40,
+      "greedy": 38.23,
+      "sem": 26.15,
+      "fewerPct": 31.6,
+      "certifiedOptimalPct": 0,
+      "meanMs": 0.1
+    },
+    {
+      "scenario": "clustered",
+      "n": 100,
+      "greedy": 98.3,
+      "sem": 66.4,
+      "fewerPct": 32.5,
+      "certifiedOptimalPct": 0,
+      "meanMs": 1.3
+    }
+  ],
+  "rounding": {
+    "legacyWorstPaise": 5.5,
+    "hamiltonWorstPaise": 0.917
+  },
+  "itemized": {
+    "perItemRoundingWorstPaise": 6.333,
+    "semWorstPaise": 0.75
+  },
+  "oddPaisaBias": {
+    "payer": {
+      "a": 7908,
+      "b": -3969,
+      "c": -3939
+    },
+    "hash": {
+      "a": -62,
+      "b": -62,
+      "c": 124
+    }
+  }
+}
