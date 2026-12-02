@@ -4,8 +4,11 @@
 [![npm](https://img.shields.io/npm/v/exact-bill-splitting.svg)](https://www.npmjs.com/package/exact-bill-splitting)
 [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24421986-blue)](https://doi.org/10.5281/zenodo.24421986)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
+[![Live demo](https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Live%20demo-yellow)](https://huggingface.co/spaces/softgpt9299/exact-bill-splitting)
 
 Exact, provably fair bill splitting and minimum-transfer debt settlement for shared-expense apps. Zero dependencies, ESM, TypeScript types included.
+
+**[Try the live demo](https://huggingface.co/spaces/softgpt9299/exact-bill-splitting)**: split a bill or settle a group in your browser, no install needed.
 
 - **Exact money.** Everything is integer minor units (paise, cents) and exact `BigInt` fractions. No floating point ever touches money.
 - **Fair rounding, with a guarantee.** One largest-remainder (Hamilton) rounding per person: shares **always sum to the bill exactly**, and each share is **within one minor unit** of its exact value. Leftover units rotate fairly across bills, instead of always landing on the payer.
