@@ -1,5 +1,5 @@
 // Seeded, reproducible. Run: node research_paper/model/bench.mjs
-import { split, settle, settleGreedy, verify, hamilton, Q } from "./sem.js";
+import { split, settle, settleGreedy, verify, hamilton, Q } from "../src/index.js";
 
 let seed = 20261121;
 const rnd = () => ((seed = (seed * 1664525 + 1013904223) >>> 0) / 2 ** 32);

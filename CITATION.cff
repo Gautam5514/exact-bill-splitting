@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "exact-bill-splitting: exact bill splitting and minimum-transfer debt settlement"
+authors:
+  - family-names: Pandit
+    given-names: Gautam
+    affiliation: Independent researcher
+version: 0.1.0
+date-released: 2026-12-02
+license: MIT
+repository-code: "https://github.com/Gautam5514/exact-bill-splitting"
+keywords:
+  - bill splitting
+  - debt settlement
+  - apportionment
+  - largest remainder method
+  - expense sharing
+preferred-citation:
+  type: article
+  title: "Exact bill splitting and minimum-transfer debt settlement: an integer model and a prediction-robust block decomposition"
+  authors:
+    - family-names: Pandit
+      given-names: Gautam
+  year: 2026
+  doi: 10.5281/zenodo.24421986
