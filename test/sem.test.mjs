@@ -1,7 +1,7 @@
-// Run: node --test research_paper/model/
+// Run: npm test
 import test from "node:test";
 import assert from "node:assert/strict";
-import { Q, split, prorate, hamilton, settle, verify, settleGreedy, netBalances, toMinor, formatMinor, convert } from "./sem.js";
+import { Q, split, prorate, hamilton, settle, verify, settleGreedy, netBalances, toMinor, formatMinor, convert } from "../src/index.js";
 
 let seed = 7;
 const rnd = () => ((seed = (seed * 1664525 + 1013904223) >>> 0) / 2 ** 32);

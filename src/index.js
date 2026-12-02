@@ -1,5 +1,7 @@
-/*
- * EM - exact integer model for bill splitting and minimum-transfer settlement.
+/*!
+ * exact-bill-splitting: exact integer bill splitting and minimum-transfer
+ * debt settlement. MIT License (c) 2026 Gautam Pandit.
+ * Paper: https://doi.org/10.5281/zenodo.24421986
  *
  * One pipeline for every split type:
  *

@@ -1,0 +1,59 @@
+{
+  "name": "exact-bill-splitting",
+  "version": "0.1.0",
+  "description": "Exact, provably fair bill splitting and minimum-transfer debt settlement for shared-expense apps: integer money, largest-remainder rounding, every split type, and certified fewest-payments settle-up.",
+  "type": "module",
+  "main": "./src/index.js",
+  "types": "./index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "import": "./src/index.js",
+      "default": "./src/index.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "src",
+    "index.d.ts",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md",
+    "CITATION.cff"
+  ],
+  "sideEffects": false,
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "bench": "node bench/bench.mjs",
+    "example": "node examples/trip.mjs",
+    "prepublishOnly": "npm test"
+  },
+  "keywords": [
+    "bill splitting",
+    "split bill",
+    "expense sharing",
+    "settle up",
+    "debt simplification",
+    "minimum cash flow",
+    "apportionment",
+    "largest remainder",
+    "hamilton method",
+    "rounding",
+    "money",
+    "bigint",
+    "splitwise"
+  ],
+  "author": "Gautam Pandit",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Gautam5514/exact-bill-splitting.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Gautam5514/exact-bill-splitting/issues"
+  },
+  "homepage": "https://github.com/Gautam5514/exact-bill-splitting#readme"
+}
